@@ -1,0 +1,170 @@
+body {
+    background-color: #161819;
+    color: #e3e2de;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+#terminal-container {
+    max-width: 760px;
+    width: 100%;
+    background: #1e2122;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border: 1px solid #2d3133;
+}
+
+/* Typography & Headers */
+h1 {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    color: #a2b997;
+    /* Soft Sage Pine */
+    margin: 10px 0;
+}
+
+.system-log {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.8rem;
+    color: #62686c;
+    text-transform: uppercase;
+}
+
+.instruction {
+    font-size: 0.95rem;
+    color: #9ba1a5;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #2d3133;
+    margin: 25px 0;
+}
+
+/* ==========================================
+   2. INTERACTIVE ROWS & HOVER REVEALS
+   ========================================== */
+.void-row {
+    margin-bottom: 20px;
+    padding: 20px;
+    background: #24282a;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Subtle highlights when hovering over a section container */
+.void-row:hover {
+    border-color: #383e41;
+    background: #282d30;
+}
+
+/* Code Syntax Spans */
+.visible-code {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.9rem;
+    color: #cbd1d5;
+    display: block;
+    font-weight: bold;
+}
+
+/* Hidden container configuration */
+.hidden-future {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, opacity 0.4s ease, margin 0.3s ease;
+    padding-left: 15px;
+    border-left: 2px solid #d98880;
+    /* Earthy Terracotta */
+}
+
+/* Smooth fade-and-slide reveal on hover */
+.void-row:hover .hidden-future {
+    max-height: 800px;
+    /* Expands smoothly */
+    opacity: 1;
+    margin-top: 15px;
+}
+
+/* Text structure inside expanded view */
+.hidden-future p:first-child {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 0.85rem;
+    color: #d98880;
+    margin: 0 0 8px 0;
+}
+
+.hidden-future p:nth-child(2) {
+    font-size: 0.95rem;
+    color: #cbd1d5;
+    margin: 0 0 15px 0;
+}
+
+/* ==========================================
+   3. MULTIMEDIA & HYPERTEXT LINKS
+   ========================================= */
+.media-preview {
+    margin: 15px 0;
+    padding: 12px;
+    background: #1a1c1e;
+    border-radius: 6px;
+    border: 1px solid #2d3133;
+    display: inline-block;
+}
+
+.media-caption {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.75rem;
+    color: #62686c;
+    margin: 0 0 8px 0;
+}
+
+img,
+video {
+    display: block;
+    border-radius: 4px;
+    max-width: 100%;
+    height: auto;
+}
+
+audio {
+    display: block;
+    margin-top: 5px;
+    width: 280px;
+    height: 36px;
+}
+
+/* Hypertext Navigation */
+.media-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #87a987;
+    /* Soft Muted Green */
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 10px;
+    transition: color 0.2s ease;
+}
+
+.media-link:hover {
+    color: #a2b997;
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    margin-top: 10px;
+}
